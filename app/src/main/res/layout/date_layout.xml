@@ -8,7 +8,7 @@
         android:layout_marginStart="6dp"
         xmlns:android="http://schemas.android.com/apk/res/android" >
         
-        <android.support.v7.widget.CardView android:layout_width="28dp"
+        <androidx.cardview.widget.CardView android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:layout_gravity="center"
                 android:id="@+id/cvImp"
@@ -28,6 +28,6 @@
                         android:textAlignment="center"
                         />
         
-        </android.support.v7.widget.CardView>
+        </androidx.cardview.widget.CardView>
         
 </LinearLayout>
